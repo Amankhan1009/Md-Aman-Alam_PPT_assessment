@@ -84,7 +84,7 @@ This enforces least privilege by restricting delete actions in S3.
 - Launch EC2 instance → SUCCESS
 
 ### ❌ Denied Action
-- Try deleting object in S3 → ACCESS DENIED
+- Try viewing buckets in S3 → ACCESS DENIED
 
 ✔ Verified: Explicit Deny overrides Allow in AWS IAM.
 
