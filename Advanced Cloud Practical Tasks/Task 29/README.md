@@ -125,4 +125,3 @@ public static class BlobToCosmos
 This project demonstrates how Azure serverless services can be integrated to automatically process and store data in the cloud using an event-driven architecture model.
 
 ---
-
